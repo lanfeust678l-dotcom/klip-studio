@@ -59,6 +59,38 @@ winget install Gyan.FFmpeg yt-dlp.yt-dlp DenoLand.Deno
 5. İndirme, müzik ve ayar sekmelerini ekle.
 6. PyInstaller ve Inno Setup ile paketle.
 
+## Kendin yap: hazır istek metni
+
+Aşağıdaki metni kopyalayıp Claude'a (ya da benzer bir yapay zekâ kodlama aracına) verebilirsin.
+
+```text
+Windows 10/11 için, uzun videolarımdan kısa klip çıkaran yerel bir program yap.
+Program yalnızca kendi bilgisayarımdaki video dosyalarıyla çalışsın.
+
+Yapı:
+- Python 3.12 ile yalnızca localhost'ta çalışan küçük bir web sunucusu ve tek sayfalık Türkçe arayüz.
+- Konuşmayı yazıya dökmek için faster-whisper (zaman damgalı), kesmek ve birleştirmek için FFmpeg.
+- NVIDIA ekran kartı varsa kullansın, yoksa işlemciyle çalışsın.
+
+Özellikler:
+1. Video seçme ve klip ayarları: klip sayısı, en az ve en çok süre.
+2. En iyi bölümleri seçme: anahtar kelimeyle, elle zaman aralığıyla ya da yerel/çevrim içi bir yapay zekâ modeliyle.
+3. Oranlar: 9:16, 4:5, 1:1, 16:9. Yüz takibiyle kadraj (OpenCV).
+4. Altyazı ekleme, çevirme, satır satır düzeltme ve SRT kaydetme.
+5. Video boyutu küçültme.
+6. Üretilen klipleri gösteren bir galeri.
+
+Kurallar:
+- Asıl videoları değiştirme ya da silme.
+- Çevrim içi bir hizmete veri gönderilecekse önce sor. API anahtarlarını kodun içine yazma.
+- Önce planı göster, sonra adım adım yap. Her adımın sonunda çalıştırıp dene.
+- Kurulum için tek bir .bat dosyası ve kısa bir kullanım notu hazırla.
+
+Bittiğinde: bir video seçip "Çalıştır" dediğimde altyazılı klipler oluşmalı.
+```
+
+Yalnızca kullanma hakkın olan videolarla çalış.
+
 ## Arayüz turu
 
 Her bölümde önce programın ekran görüntüsü, altında özelliğin nasıl çalıştığını gösteren **örnek animasyon** yer alır. Animasyonlar gerçek program kaydı değil, arayüzden esinlenen canlandırmalardır (adres, dosya adı ve boyutlar örnektir).
